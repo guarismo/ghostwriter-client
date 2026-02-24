@@ -1,0 +1,36 @@
+{
+  "name": "ghostwriter-client",
+  "version": "0.1.0-beta",
+  "description": "Node.js GraphQL client for Ghostwriter penetration test reporting platform",
+  "main": "lib/ghostwriter-client.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/ghostwriter-client.git"
+  },
+  "keywords": [
+    "ghostwriter",
+    "graphql",
+    "pentesting",
+    "reporting",
+    "security",
+    "api-client"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "scripts": {
+    "test": "node examples/full-test.js",
+    "test:create": "node examples/test-create-report.js",
+    "test:schema": "node scripts/test-schema.js",
+    "test:connection": "node scripts/test-connection.js"
+  },
+  "keywords": [
+    "ghostwriter",
+    "graphql",
+    "penetration-testing",
+    "reporting",
+    "security-assessment"
+  ]
+}
